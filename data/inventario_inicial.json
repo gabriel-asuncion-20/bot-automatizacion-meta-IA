@@ -1,0 +1,29 @@
+[
+  {"sku": "OVR-NEG-S", "modelo": "Camiseta Oversize Heavyweight", "color": "Negra", "talla": "S", "precio": 18.00, "stock": 8},
+  {"sku": "OVR-NEG-M", "modelo": "Camiseta Oversize Heavyweight", "color": "Negra", "talla": "M", "precio": 18.00, "stock": 14},
+  {"sku": "OVR-NEG-L", "modelo": "Camiseta Oversize Heavyweight", "color": "Negra", "talla": "L", "precio": 18.00, "stock": 10},
+  {"sku": "OVR-NEG-XL", "modelo": "Camiseta Oversize Heavyweight", "color": "Negra", "talla": "XL", "precio": 18.00, "stock": 0},
+
+  {"sku": "OVR-HUE-S", "modelo": "Camiseta Oversize Heavyweight", "color": "Blanca Hueso", "talla": "S", "precio": 18.00, "stock": 5},
+  {"sku": "OVR-HUE-M", "modelo": "Camiseta Oversize Heavyweight", "color": "Blanca Hueso", "talla": "M", "precio": 18.00, "stock": 9},
+  {"sku": "OVR-HUE-L", "modelo": "Camiseta Oversize Heavyweight", "color": "Blanca Hueso", "talla": "L", "precio": 18.00, "stock": 6},
+
+  {"sku": "OVR-OLI-M", "modelo": "Camiseta Oversize Heavyweight", "color": "Verde Oliva", "talla": "M", "precio": 18.00, "stock": 7},
+  {"sku": "OVR-OLI-L", "modelo": "Camiseta Oversize Heavyweight", "color": "Verde Oliva", "talla": "L", "precio": 18.00, "stock": 4},
+
+  {"sku": "BAS-BLA-S", "modelo": "Camiseta Básica Classic Fit", "color": "Blanca", "talla": "S", "precio": 15.00, "stock": 10},
+  {"sku": "BAS-BLA-M", "modelo": "Camiseta Básica Classic Fit", "color": "Blanca", "talla": "M", "precio": 15.00, "stock": 15},
+  {"sku": "BAS-BLA-L", "modelo": "Camiseta Básica Classic Fit", "color": "Blanca", "talla": "L", "precio": 15.00, "stock": 12},
+  {"sku": "BAS-BLA-XL", "modelo": "Camiseta Básica Classic Fit", "color": "Blanca", "talla": "XL", "precio": 15.00, "stock": 6},
+
+  {"sku": "BAS-NEG-M", "modelo": "Camiseta Básica Classic Fit", "color": "Negra", "talla": "M", "precio": 15.00, "stock": 11},
+  {"sku": "BAS-NEG-L", "modelo": "Camiseta Básica Classic Fit", "color": "Negra", "talla": "L", "precio": 15.00, "stock": 9},
+
+  {"sku": "BOX-GRI-S", "modelo": "Camiseta Boxy Fit Vintage Acid Wash", "color": "Gris Carbón", "talla": "S", "precio": 22.00, "stock": 0},
+  {"sku": "BOX-GRI-M", "modelo": "Camiseta Boxy Fit Vintage Acid Wash", "color": "Gris Carbón", "talla": "M", "precio": 22.00, "stock": 5},
+  {"sku": "BOX-GRI-L", "modelo": "Camiseta Boxy Fit Vintage Acid Wash", "color": "Gris Carbón", "talla": "L", "precio": 22.00, "stock": 4},
+
+  {"sku": "DRY-AZU-M", "modelo": "Camiseta Deportiva Dry-Tech", "color": "Azul Marino", "talla": "M", "precio": 16.00, "stock": 8},
+  {"sku": "DRY-AZU-L", "modelo": "Camiseta Deportiva Dry-Tech", "color": "Azul Marino", "talla": "L", "precio": 16.00, "stock": 7},
+  {"sku": "DRY-NEG-M", "modelo": "Camiseta Deportiva Dry-Tech", "color": "Negra", "talla": "M", "precio": 16.00, "stock": 10}
+]
